@@ -1,0 +1,5 @@
+com/mtrsolution/eventicscanner/BuildConfig.java
+ com.mtrsolution.eventicscanner.BuildConfig
+com/mtrsolution/eventicscanner/MainActivity.java
+ com.mtrsolution.eventicscanner.MainActivity
+ com.mtrsolution.eventicscanner.MainActivity$1

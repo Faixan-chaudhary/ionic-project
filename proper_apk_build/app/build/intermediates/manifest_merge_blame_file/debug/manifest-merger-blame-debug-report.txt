@@ -1,0 +1,72 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mtrsolution.eventicscanner"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="30" />
+9-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:7:5-67
+11-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:7:22-64
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:8:5-65
+12-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:8:22-62
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:9:5-81
+13-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:9:22-78
+14    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+14-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:10:5-80
+14-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:10:22-77
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:11:5-79
+15-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:11:22-76
+16    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+16-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:12:5-76
+16-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:12:22-73
+17
+18    <application
+18-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:14:5-32:19
+19        android:allowBackup="true"
+19-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:15:9-35
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.6.0] /home/faizan-khalid/.gradle/caches/transforms-2/files-2.1/3732dbaed7efee9bf6fb58da2e28e003/core-1.6.0/AndroidManifest.xml:24:18-86
+21        android:debuggable="true"
+22        android:hardwareAccelerated="true"
+22-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:19:9-43
+23        android:icon="@mipmap/ic_launcher"
+23-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:16:9-43
+24        android:label="Eventic Scanner"
+24-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:17:9-40
+25        android:theme="@android:style/Theme.Black.NoTitleBar"
+25-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:18:9-62
+26        android:usesCleartextTraffic="true" >
+26-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:20:9-44
+27        <activity
+27-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:22:9-31:20
+28            android:name="com.mtrsolution.eventicscanner.MainActivity"
+28-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:23:13-41
+29            android:configChanges="orientation|screenSize|keyboardHidden"
+29-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:25:13-74
+30            android:exported="true"
+30-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:24:13-36
+31            android:screenOrientation="portrait" >
+31-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:26:13-49
+32            <intent-filter>
+32-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:27:13-30:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:28:17-69
+33-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:28:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:29:17-77
+35-->/home/faizan-khalid/Downloads/Final-Angular/Angular-ionic (3)/Angular-ionic/Eventic Scanner Mobile Application/proper_apk_build/app/src/main/AndroidManifest.xml:29:27-74
+36            </intent-filter>
+37        </activity>
+38    </application>
+39
+40</manifest>
